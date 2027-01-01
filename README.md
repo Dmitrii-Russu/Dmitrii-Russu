@@ -1,7 +1,7 @@
 # Dmitrii Russu
 
 Java backend engineering with Spring Boot and PostgreSQL.  
-I build backend systems and document the engineering decisions behind them.
+I build backend systems and document the engineering decisions behind them.  
 4+ years of commercial experience: legal aid CRM at the Norwegian Refugee Council.
 
 ## Selected project
