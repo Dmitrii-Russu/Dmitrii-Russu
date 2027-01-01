@@ -6,7 +6,7 @@ I build backend systems and document the engineering decisions behind them.
 
 ## Selected project
 
-[OAuth 2.0 / OIDC System: Authorization Server, Resource Server, Client](https://github.com/spring-backend-architecture/petclinic-backend-architecture)
+[OAuth 2.0 / OIDC System: Authorization Server, Resource Server, Client](https://github.com/Dmitrii-Russu/petclinic-backend-architecture)
 
 Three Spring Boot applications built on the PetClinic domain and secured with Spring Security. Covers OAuth 2.0 / OIDC authentication, JWT-based authorization, PostgreSQL data access, database integrity, concurrency scenarios, and integration testing with Testcontainers.
 
