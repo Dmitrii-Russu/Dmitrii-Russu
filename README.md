@@ -23,7 +23,7 @@ Three Spring Boot applications built on the PetClinic domain and secured with Sp
 - **Distributed-system concerns:** [Idempotency](https://dmitrii-russu.github.io/posts/idempotency/)
 - **Architecture:** [Clean Architecture in Spring Boot Without the Excess Theory: JDBC, JPA, and Transactions](https://dmitrii-russu.github.io/posts/clean-architecture-spring-boot/)
 
-[All articles on the blog.](https://dmitrii-russu.github.io)
+[All articles on the blog](https://dmitrii-russu.github.io)
 
 ## Contact
 
