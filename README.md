@@ -20,7 +20,8 @@ A system of three Spring Boot applications secured with Spring Security. Covers 
 - **Transaction design:** ["Grouping SQL Queries" Is Not a Transaction Boundary](https://dmitrii-russu.github.io/posts/transaction-boundary-criterion/)
 - **Domain modeling:** [Aggregate Loading Criterion](https://dmitrii-russu.github.io/posts/aggregate-loading-criterion/)
 - **Distributed-system concerns:** [Idempotency](https://dmitrii-russu.github.io/posts/idempotency/)
-- **Architecture:** [Clean Architecture in Spring Boot Without the Excess Theory: JDBC, JPA, and Transactions](https://dmitrii-russu.github.io/posts/clean-architecture-spring-boot/)  
+- **Architecture:** [Clean Architecture in Spring Boot Without the Excess Theory: JDBC, JPA, and Transactions](https://dmitrii-russu.github.io/posts/clean-architecture-spring-boot/)
+
 [All articles - Blog](https://dmitrii-russu.github.io)
 
 ## Contact
