@@ -20,3 +20,9 @@ A system of three Spring Boot applications secured with Spring Security. Covers 
 - [Clean Architecture in Spring: Why the Usual Arguments in Its Favor Are Not Enough](https://dmitrii-russu.github.io/posts/clean-architecture-in-spring-usual-arguments-not-enough/)
 
 [All articles - Blog](https://dmitrii-russu.github.io)
+
+## Contact
+
+- Email: [dmitriirussulink@gmail.com](mailto:dmitriirussulink@gmail.com)
+- LinkedIn: [Dmitrii Russu](https://www.linkedin.com/in/dmitrii-russu-5b77b3329/)
+- Viber / Telegram / WhatsApp: available on request.
