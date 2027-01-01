@@ -1,6 +1,7 @@
 # Dmitrii Russu
 
 Java backend engineering with Spring Boot and PostgreSQL. 
+
 I build backend systems and document the engineering decisions behind them.
 
 ## Selected project
