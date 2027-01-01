@@ -14,11 +14,13 @@ A system of three Spring Boot applications secured with Spring Security. Covers 
 **Engineering decisions by criteria, not conventions.**
 
 **Selected articles:**
-- [Spring Security: Multiple Logins per Account Without a Custom UserDetails Implementation](https://dmitrii-russu.github.io/posts/spring-security-multiple-logins-per-account/)
-- [Integrity Violation Handling Policy in Spring Boot + PostgreSQL](https://dmitrii-russu.github.io/posts/integrity-violation-handling-spring-boot-postgresql/)
-- [When Should a Database Exception Be Translated into a Domain Exception?](https://dmitrii-russu.github.io/posts/database-exception-to-domain-exception-spring/)
-- [Clean Architecture in Spring: Why the Usual Arguments in Its Favor Are Not Enough](https://dmitrii-russu.github.io/posts/clean-architecture-in-spring-usual-arguments-not-enough/)
-
+- **Security:** [Multiple Logins per Account](https://dmitrii-russu.github.io/posts/spring-security-multiple-logins-per-account/)
+- **Database engineering:** [Integrity Violation Handling Policy](https://dmitrii-russu.github.io/posts/integrity-violation-handling-spring-boot-postgresql/)
+- **Persistence architecture:** [JdbcClient, Spring Data JDBC, and JPA](https://dmitrii-russu.github.io/posts/jdbcclient-spring-data-jdbc-jpa-boundary/)
+- **Transaction design:** ["Grouping SQL Queries" Is Not a Transaction Boundary](https://dmitrii-russu.github.io/posts/transaction-boundary-criterion/)
+- **Domain modeling:** [Aggregate Loading Criterion](https://dmitrii-russu.github.io/posts/aggregate-loading-criterion/)
+- **Distributed-system concerns:** [Idempotency](https://dmitrii-russu.github.io/posts/idempotency/)
+- **Architecture:** [Clean Architecture in Spring Boot Without the Excess Theory: JDBC, JPA, and Transactions](https://dmitrii-russu.github.io/posts/clean-architecture-spring-boot/)
 [All articles - Blog](https://dmitrii-russu.github.io)
 
 ## Contact
